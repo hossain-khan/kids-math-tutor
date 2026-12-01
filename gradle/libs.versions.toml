@@ -1,7 +1,7 @@
 [versions]
 activityCompose = "1.13.0"
 # https://developer.android.com/build/releases/gradle-plugin
-agp = "9.5.1"
+agp = "9.5.3"
 circuit = "0.39.0"
 composeBom = "2026.09.00"
 coreKtx = "1.19.1"
