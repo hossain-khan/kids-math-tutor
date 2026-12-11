@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **Google Play Store & README Marketing Assets (`v1.29.0`)**: Added reproducible Play Store asset generator (`scripts/play-store/`) and generated framed phone screenshots (`1080×1920`), 10-inch tablet screenshots (`1920×1200`), 4 Feature Graphic variants (`1024×500`), and dark/light GitHub README hero banners (`1800×600`)
+
 ### Fixed
 - **CI Post-Merge Check Runner**: Switched `Post Merge Check` workflow runner from `ubuntu-slim` to standard `ubuntu-latest`, eliminating runner setup failure caused by `setup-android` attempting to install the deprecated `tools` package
 

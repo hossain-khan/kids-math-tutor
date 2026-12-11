@@ -1,0 +1,282 @@
+{
+  "version": "v1.29.0",
+  "app_name": "Kids Math Pup Tutor",
+  "app_icon": "project-resources/app-icon/app-pup-tutor-icon.png",
+  "output_dir": "project-resources/google-play/generated/v1.29.0",
+  "brand": {
+    "accent": "#F8BB71",
+    "font_family": "DynaPuff",
+    "font_woff2": "scripts/play-store/fonts/DynaPuff-latin.woff2",
+    "google_fonts_css": "",
+    "enable_grain": true
+  },
+  "themes": {
+    "dark": {
+      "bg": "#1E1712",
+      "bg_accent": "radial-gradient(circle at 82% 20%, rgba(248, 187, 113, 0.20), transparent 55%)",
+      "ink": "#FFF8F4",
+      "ink_sub": "rgba(255, 248, 244, 0.78)",
+      "eyebrow_bg": "rgba(248, 187, 113, 0.18)",
+      "eyebrow_ink": "#FFDDB9",
+      "eyebrow_border": "rgba(248, 187, 113, 0.38)",
+      "grain_opacity": "0.04",
+      "bezel_shadow": "0 40px 90px rgba(0, 0, 0, 0.58), 0 12px 28px rgba(0, 0, 0, 0.42)"
+    },
+    "light": {
+      "bg": "#FFF8F4",
+      "bg_accent": "radial-gradient(circle at 85% 12%, rgba(131, 84, 20, 0.08), transparent 48%)",
+      "ink": "#211A13",
+      "ink_sub": "rgba(33, 26, 19, 0.74)",
+      "eyebrow_bg": "rgba(131, 84, 20, 0.10)",
+      "eyebrow_ink": "#663E00",
+      "eyebrow_border": "rgba(131, 84, 20, 0.24)",
+      "grain_opacity": "0.03",
+      "bezel_shadow": "0 36px 80px rgba(33, 26, 19, 0.20), 0 10px 24px rgba(33, 26, 19, 0.12)"
+    },
+    "accent_1": {
+      "bg": "#D8E9B8",
+      "bg_accent": "radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.35), transparent 52%)",
+      "ink": "#211A13",
+      "ink_sub": "rgba(33, 26, 19, 0.78)",
+      "eyebrow_bg": "rgba(61, 75, 39, 0.12)",
+      "eyebrow_ink": "#2D3A18",
+      "eyebrow_border": "rgba(61, 75, 39, 0.24)",
+      "grain_opacity": "0.035",
+      "bezel_shadow": "0 36px 80px rgba(33, 26, 19, 0.24), 0 10px 24px rgba(33, 26, 19, 0.14)"
+    },
+    "accent_2": {
+      "bg": "#FFDDB9",
+      "bg_accent": "radial-gradient(circle at 80% 10%, rgba(255, 255, 255, 0.38), transparent 50%)",
+      "ink": "#211A13",
+      "ink_sub": "rgba(33, 26, 19, 0.78)",
+      "eyebrow_bg": "rgba(102, 62, 0, 0.10)",
+      "eyebrow_ink": "#663E00",
+      "eyebrow_border": "rgba(102, 62, 0, 0.22)",
+      "grain_opacity": "0.035",
+      "bezel_shadow": "0 36px 80px rgba(33, 26, 19, 0.24), 0 10px 24px rgba(33, 26, 19, 0.14)"
+    },
+    "accent_3": {
+      "bg": "#E6E3D1",
+      "bg_accent": "radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.32), transparent 50%)",
+      "ink": "#211A13",
+      "ink_sub": "rgba(33, 26, 19, 0.78)",
+      "eyebrow_bg": "rgba(33, 26, 19, 0.09)",
+      "eyebrow_ink": "#211A13",
+      "eyebrow_border": "rgba(33, 26, 19, 0.18)",
+      "grain_opacity": "0.035",
+      "bezel_shadow": "0 36px 80px rgba(33, 26, 19, 0.24), 0 10px 24px rgba(33, 26, 19, 0.14)"
+    }
+  },
+  "crop": {
+    "phone": { "top": 0.052, "bottom": 0.020 },
+    "tablet": { "top": 0.032, "bottom": 0.024 },
+    "tablet_fullscreen": { "top": 0.0, "bottom": 0.0 }
+  },
+  "screenshots": {
+    "phone_home": "project-resources/google-play/screenshots/pixel-9proxl-v1.23.0/Screenshot_20260103_172750.png",
+    "phone_practice": "project-resources/google-play/screenshots/pixel-9proxl-v1.23.0/Screenshot_20260103_172919.png",
+    "phone_hint": "project-resources/google-play/screenshots/pixel-9proxl-v1.23.0/Screenshot_20260103_172948.png",
+    "phone_games": "project-resources/google-play/screenshots/pixel-9proxl-v1.23.0/Screenshot_20260103_172532.png",
+    "phone_badges": "project-resources/google-play/screenshots/pixel-9proxl-v1.23.0/Screenshot_20260103_172819.png",
+    "phone_progress": "project-resources/google-play/screenshots/pixel-9proxl-v1.23.0/Screenshot_20260103_172836.png",
+    "phone_results": "project-resources/google-play/screenshots/pixel-9proxl-v1.23.0/Screenshot_20260103_173108.png",
+    "phone_parents": "project-resources/google-play/screenshots/pixel-9proxl-v1.23.0/Screenshot_20260103_172608.png",
+    "tablet_home": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_171640.png",
+    "tablet_practice": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_171917.png",
+    "tablet_memory": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_171832.png",
+    "tablet_badges": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_172117.png",
+    "tablet_progress": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_171653.png",
+    "tablet_results": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_172045.png",
+    "tablet_hints": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_173222.png",
+    "tablet_parents": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_173152.png"
+  },
+  "phone_hero": {
+    "layout": "phone_panoramic",
+    "theme": "dark",
+    "eyebrow": "K-2 MATH TUTOR",
+    "headline": "Math practice kids actually love.",
+    "subtitle": "Daily streaks, playful games, and friendly pup guidance.",
+    "right_eyebrow": "ZERO ADS · OFFLINE",
+    "right_headline": "Built for small hands.",
+    "right_subtitle": "Large number pads, instant feedback, and zero distractions.",
+    "pills": ["K-2", "NO ADS", "OFFLINE"],
+    "primary_slot": "phone_home",
+    "secondary_slot": "phone_practice"
+  },
+  "phone_slides": [
+    {
+      "filename": "03_visual_hints.png",
+      "theme": "light",
+      "eyebrow": "STEP-BY-STEP HINTS",
+      "headline": "Gentle visual help when stuck.",
+      "subtitle": "Visual dot counters guide kids to the answer.",
+      "slot": "phone_hint"
+    },
+    {
+      "filename": "04_mini_games.png",
+      "theme": "accent_1",
+      "eyebrow": "FUN MINI-GAMES",
+      "headline": "Unlock games by practicing.",
+      "subtitle": "Math Race, Memory Match, and Number Sequence.",
+      "slot": "phone_games"
+    },
+    {
+      "filename": "05_badges.png",
+      "theme": "accent_2",
+      "eyebrow": "27 ACHIEVEMENT BADGES",
+      "headline": "Celebrate every milestone.",
+      "subtitle": "Collect Math Pup badges for streaks and accuracy.",
+      "slot": "phone_badges"
+    },
+    {
+      "filename": "06_progress.png",
+      "theme": "accent_3",
+      "eyebrow": "PARENT INSIGHTS",
+      "headline": "Track accuracy and streaks.",
+      "subtitle": "Review solved problems, daily accuracy, and progress.",
+      "slot": "phone_progress"
+    },
+    {
+      "filename": "07_results.png",
+      "theme": "light",
+      "eyebrow": "SESSION REVIEW",
+      "headline": "Review scores & every answer.",
+      "subtitle": "Clear score summaries and problem-by-problem feedback.",
+      "slot": "phone_results"
+    },
+    {
+      "filename": "08_parent_controls.png",
+      "theme": "accent_1",
+      "eyebrow": "PARENTAL CONTROLS",
+      "headline": "Set grade limits & parent PINs.",
+      "subtitle": "Set grade limits, adaptive difficulty, and parent PINs.",
+      "slot": "phone_parents"
+    }
+  ],
+  "tablet_slides": [
+    {
+      "filename": "01_tablet_hero.png",
+      "theme": "dark",
+      "eyebrow": "K-2 MATH TUTOR",
+      "headline": "Adaptive layout for tablets.",
+      "subtitle": "Navigation rail, daily streaks, and quick stats at a glance.",
+      "slot": "tablet_home",
+      "crop_mode": "tablet"
+    },
+    {
+      "filename": "02_tablet_practice.png",
+      "theme": "light",
+      "eyebrow": "INSTANT FEEDBACK",
+      "headline": "Distraction-free math practice.",
+      "subtitle": "Wide number pad and encouraging pup feedback.",
+      "slot": "tablet_practice",
+      "crop_mode": "tablet"
+    },
+    {
+      "filename": "03_tablet_games.png",
+      "theme": "accent_1",
+      "eyebrow": "MEMORY MATCH",
+      "headline": "Match equations to answers.",
+      "subtitle": "4x4 card challenges that reinforce mental math.",
+      "slot": "tablet_memory",
+      "crop_mode": "tablet"
+    },
+    {
+      "filename": "04_tablet_badges.png",
+      "theme": "accent_2",
+      "eyebrow": "REWARDS",
+      "headline": "27 pup badges to unlock.",
+      "subtitle": "Reward consistent effort, speed, and accuracy.",
+      "slot": "tablet_badges",
+      "crop_mode": "tablet"
+    },
+    {
+      "filename": "05_tablet_progress.png",
+      "theme": "accent_3",
+      "eyebrow": "PROGRESS TRACKING",
+      "headline": "See growth across operations.",
+      "subtitle": "Detailed session history and accuracy breakdowns.",
+      "slot": "tablet_progress",
+      "crop_mode": "tablet"
+    },
+    {
+      "filename": "06_tablet_results.png",
+      "theme": "light",
+      "eyebrow": "SESSION REVIEW",
+      "headline": "Review scores & every answer.",
+      "subtitle": "Side-by-side score summary and problem review.",
+      "slot": "tablet_results",
+      "crop_mode": "tablet"
+    },
+    {
+      "filename": "07_tablet_hints.png",
+      "theme": "accent_1",
+      "eyebrow": "STEP-BY-STEP HINTS",
+      "headline": "Gentle visual help when stuck.",
+      "subtitle": "Guided step-by-step breakdowns build confidence.",
+      "slot": "tablet_hints",
+      "crop_mode": "tablet"
+    },
+    {
+      "filename": "08_tablet_parents.png",
+      "theme": "accent_2",
+      "eyebrow": "PARENTAL CONTROLS",
+      "headline": "Set grade limits & parent PINs.",
+      "subtitle": "Manage grade limits, hints, and adaptive difficulty.",
+      "slot": "tablet_parents",
+      "crop_mode": "tablet"
+    }
+  ],
+  "feature_graphic_variants": [
+    {
+      "filename": "feature-graphic-single-tablet.png",
+      "layout": "single_tablet",
+      "eyebrow": "K-2 · NO ADS · OFFLINE",
+      "title": "Kids Math Pup Tutor",
+      "subtitle": "Fun math practice, mini-games & badges for K-2.",
+      "pills": ["K-2", "GAMES", "BADGES"],
+      "slot": "tablet_home",
+      "crop_mode": "tablet"
+    },
+    {
+      "filename": "feature-graphic-three-phone-fan.png",
+      "layout": "three_phone_fan",
+      "eyebrow": "K-2 · NO ADS · OFFLINE",
+      "title": "Kids Math Pup Tutor",
+      "subtitle": "Fun math practice, mini-games & badges for K-2.",
+      "pills": ["K-2", "GAMES", "BADGES"],
+      "slots": ["phone_practice", "phone_home", "phone_badges"],
+      "crop_mode": "phone"
+    },
+    {
+      "filename": "feature-graphic-two-phone-staggered.png",
+      "layout": "two_phone_staggered",
+      "eyebrow": "K-2 · NO ADS · OFFLINE",
+      "title": "Kids Math Pup Tutor",
+      "subtitle": "Fun math practice, mini-games & badges for K-2.",
+      "pills": ["K-2", "GAMES", "BADGES"],
+      "slots": ["phone_home", "phone_practice"],
+      "crop_mode": "phone"
+    },
+    {
+      "filename": "feature-graphic-centered-spotlight.png",
+      "layout": "centered_spotlight",
+      "eyebrow": "K-2 · NO ADS · OFFLINE",
+      "title": "Kids Math Pup Tutor",
+      "subtitle": "Fun math practice, mini-games & badges for K-2.",
+      "pills": ["K-2", "GAMES", "BADGES"]
+    }
+  ],
+  "readme_banner": {
+    "output_path_dark": "project-resources/gh-banner/readme-banner-dark.png",
+    "output_path_light": "project-resources/gh-banner/readme-banner-light.png",
+    "eyebrow": "ANDROID · COMPOSE · K-2",
+    "title": "Kids Math Pup Tutor",
+    "subtitle": "Ad-free, privacy-first math learning for K-2 kids.",
+    "pills": ["COMPOSE", "CIRCUIT", "NO ADS"],
+    "primary_slot": "tablet_home",
+    "secondary_slot": "tablet_practice",
+    "phone_slot": "phone_home",
+    "tablet_crop_mode": "tablet"
+  }
+}
