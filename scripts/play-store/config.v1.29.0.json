@@ -6,8 +6,8 @@
   "brand": {
     "accent": "#F8BB71",
     "font_family": "DynaPuff",
-    "font_woff2": "",
-    "google_fonts_css": "https://fonts.googleapis.com/css2?family=DynaPuff:wght@400;500;600;700&display=swap",
+    "font_woff2": "scripts/play-store/fonts/DynaPuff-latin.woff2",
+    "google_fonts_css": "",
     "enable_grain": true
   },
   "themes": {
