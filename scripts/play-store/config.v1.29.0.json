@@ -68,7 +68,7 @@
     }
   },
   "crop": {
-    "phone": { "top": 0.045, "bottom": 0.020 },
+    "phone": { "top": 0.052, "bottom": 0.020 },
     "tablet": { "top": 0.032, "bottom": 0.024 },
     "tablet_fullscreen": { "top": 0.0, "bottom": 0.0 }
   },
@@ -79,11 +79,16 @@
     "phone_games": "project-resources/google-play/screenshots/pixel-9proxl-v1.23.0/Screenshot_20260103_172532.png",
     "phone_badges": "project-resources/google-play/screenshots/pixel-9proxl-v1.23.0/Screenshot_20260103_172819.png",
     "phone_progress": "project-resources/google-play/screenshots/pixel-9proxl-v1.23.0/Screenshot_20260103_172836.png",
+    "phone_results": "project-resources/google-play/screenshots/pixel-9proxl-v1.23.0/Screenshot_20260103_173108.png",
+    "phone_parents": "project-resources/google-play/screenshots/pixel-9proxl-v1.23.0/Screenshot_20260103_172608.png",
     "tablet_home": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_171640.png",
     "tablet_practice": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_171917.png",
     "tablet_memory": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_171832.png",
     "tablet_badges": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_172117.png",
-    "tablet_progress": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_171653.png"
+    "tablet_progress": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_171653.png",
+    "tablet_results": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_172045.png",
+    "tablet_hints": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_173222.png",
+    "tablet_parents": "project-resources/google-play/screenshots/pixel-tablet-v1.23.0/Screenshot_20260103_173152.png"
   },
   "phone_hero": {
     "layout": "phone_panoramic",
@@ -130,6 +135,22 @@
       "headline": "Track accuracy and streaks.",
       "subtitle": "Review solved problems, daily accuracy, and progress.",
       "slot": "phone_progress"
+    },
+    {
+      "filename": "07_results.png",
+      "theme": "light",
+      "eyebrow": "SESSION REVIEW",
+      "headline": "Review scores & every answer.",
+      "subtitle": "Clear score summaries and problem-by-problem feedback.",
+      "slot": "phone_results"
+    },
+    {
+      "filename": "08_parent_controls.png",
+      "theme": "accent_1",
+      "eyebrow": "PARENTAL CONTROLS",
+      "headline": "Set grade limits & parent PINs.",
+      "subtitle": "Set grade limits, adaptive difficulty, and parent PINs.",
+      "slot": "phone_parents"
     }
   ],
   "tablet_slides": [
@@ -176,6 +197,33 @@
       "headline": "See growth across operations.",
       "subtitle": "Detailed session history and accuracy breakdowns.",
       "slot": "tablet_progress",
+      "crop_mode": "tablet"
+    },
+    {
+      "filename": "06_tablet_results.png",
+      "theme": "light",
+      "eyebrow": "SESSION REVIEW",
+      "headline": "Review scores & every answer.",
+      "subtitle": "Side-by-side score summary and problem review.",
+      "slot": "tablet_results",
+      "crop_mode": "tablet"
+    },
+    {
+      "filename": "07_tablet_hints.png",
+      "theme": "accent_1",
+      "eyebrow": "STEP-BY-STEP HINTS",
+      "headline": "Gentle visual help when stuck.",
+      "subtitle": "Guided step-by-step breakdowns build confidence.",
+      "slot": "tablet_hints",
+      "crop_mode": "tablet"
+    },
+    {
+      "filename": "08_tablet_parents.png",
+      "theme": "accent_2",
+      "eyebrow": "PARENTAL CONTROLS",
+      "headline": "Set grade limits & parent PINs.",
+      "subtitle": "Manage grade limits, hints, and adaptive difficulty.",
+      "slot": "tablet_parents",
       "crop_mode": "tablet"
     }
   ],
